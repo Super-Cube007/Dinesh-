@@ -1,0 +1,6 @@
+{
+  "name": "ViroStore",
+  "description": "Interactive virology specimen catalog and educational storefront for exploring viral structures, specializations, abilities, and evolution.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
